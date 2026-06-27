@@ -1,0 +1,13 @@
+.app-container {
+  min-height: 100vh;
+  background: #0f1117;
+}
+
+.main-content {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
