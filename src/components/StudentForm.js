@@ -75,7 +75,6 @@ function StudentForm({ onAddStudent, existingRolls }) {
 
       <form onSubmit={handleSubmit} className="student-form" noValidate>
 
-        {/* Roll Number */}
         <div className="form-group">
           <label htmlFor="rollNumber" className="form-label">Roll Number</label>
           <input
@@ -92,14 +91,14 @@ function StudentForm({ onAddStudent, existingRolls }) {
           {errors.rollNumber && <span className="error-msg">{errors.rollNumber}</span>}
         </div>
 
-        {/* Student Name */}
+        
         <div className="form-group">
           <label htmlFor="name" className="form-label">Student Name</label>
           <input
             id="name"
             type="text"
             className={`form-input ${errors.name ? 'input-error' : ''}`}
-            placeholder="e.g. Rahul Sharma"
+            placeholder="e.g. Khushi"
             value={name}
             onChange={(e) => {
               setName(e.target.value);
@@ -109,7 +108,7 @@ function StudentForm({ onAddStudent, existingRolls }) {
           {errors.name && <span className="error-msg">{errors.name}</span>}
         </div>
 
-        {/* Marks */}
+      
         <div className="form-group">
           <label htmlFor="marks" className="form-label">
             Marks <span className="marks-hint">(out of 100)</span>
@@ -118,7 +117,7 @@ function StudentForm({ onAddStudent, existingRolls }) {
             id="marks"
             type="number"
             className={`form-input ${errors.marks ? 'input-error' : ''}`}
-            placeholder="e.g. 85"
+            placeholder="e.g. 90"
             value={marks}
             onChange={(e) => {
               setMarks(e.target.value);
